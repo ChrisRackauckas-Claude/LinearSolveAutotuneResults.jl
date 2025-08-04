@@ -1,0 +1,44 @@
+.DS_Store
+Thumbs.db
+*~
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Julia compiled
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+*.jl.deps
+deps/deps.jl
+Manifest.toml
+
+# Local preferences
+LocalPreferences.toml
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS generated files
+*.swp
+*.swo
+
+# IDE files
+.vscode/
+.idea/
+
+# Build artifacts
+docs/build/
+docs/site/
+
+# Generated plots (these will be in the results folders)
+*.png
+*.pdf
+!results/**/*.png
+
+# Backup files
+*~
+*.backup
+*.bak
